@@ -1,0 +1,60 @@
+# Manipulação de dados
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Visualização
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Machine Learning
+scikit-learn>=1.6.0
+xgboost>=3.0.0
+
+# Tratamento de dados faltantes
+missingno>=0.5.2
+
+# Engenharia de atributos
+category-encoders>=2.8.0
+
+# Balanceamento de classes
+imbalanced-learn>=0.14.0
+
+# Seleção de atributos
+mlxtend>=0.23.0
+
+# Otimização de hiperparâmetros
+optuna>=4.4.0
+
+# Estatística
+scipy>=1.15.0
+statsmodels>=0.14.5
+
+# Interpretabilidade dos modelos
+shap>=0.48.0
+
+# Relatórios e métricas
+tabulate>=0.9.0
+
+# Notebook
+jupyter>=1.1.1
+notebook>=7.4.0
+ipykernel>=6.30.0
+
+# Barras de progresso
+tqdm>=4.67.0
+
+# Leitura de arquivos
+openpyxl>=3.1.5
+xlrd>=2.0.1
+
+# Persistência de modelos
+joblib>=1.5.0
+
+# Detecção de outliers
+pyod>=2.0.5
+
+# Pipeline de ML
+feature-engine>=1.9.3
+
+# Configurações e utilitários
+python-dotenv>=1.1.0
